@@ -22,8 +22,7 @@ The goal is to demonstrate a complete scalable system that handles:
 
 # 📌 Architecture Diagram
 
-<img width="4929" height="2060" alt="image" src="https://github.com/user-attachments/assets/b6377e9a-fe98-4d3d-ac07-e90de69b2b1e" />
-
+<img width="4621" height="1932" alt="image" src="https://github.com/user-attachments/assets/2f8fb83f-4d0a-49be-95ea-f8ed7fa5385a" />
 
 ---
 
